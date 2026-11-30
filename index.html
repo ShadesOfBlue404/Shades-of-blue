@@ -1,0 +1,288 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Geçmişin Bir Adım Ötesinde | Kitaplık</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Georgia, serif;
+  background: #071426;
+  color: #eaf4ff;
+}
+
+header {
+  padding: 22px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #0b1d35;
+  border-bottom: 1px solid #31577e;
+}
+
+.logo {
+  font-size: 23px;
+  color: #a8d5f5;
+  letter-spacing: 3px;
+}
+
+nav a {
+  color: #d8eaff;
+  text-decoration: none;
+  margin-left: 18px;
+  font-size: 14px;
+}
+
+.hero {
+  min-height: 420px;
+  padding: 90px 20px;
+  text-align: center;
+  background:
+    radial-gradient(circle at top right, #478ccb55, transparent 45%),
+    linear-gradient(135deg, #102b50, #071426, #245a91);
+}
+
+.tag {
+  color: #a8d5f5;
+  letter-spacing: 4px;
+  font-size: 12px;
+}
+
+.hero h1 {
+  font-size: 38px;
+  margin-top: 25px;
+  line-height: 1.4;
+}
+
+.hero p {
+  color: #c1d9ef;
+  max-width: 500px;
+  margin: 20px auto;
+  line-height: 1.9;
+}
+
+.button {
+  display: inline-block;
+  background: linear-gradient(100deg, #478ccb, #245a91);
+  color: white;
+  text-decoration: none;
+  padding: 14px 27px;
+  border-radius: 30px;
+  margin-top: 15px;
+  transition: 0.3s;
+}
+
+.button:hover {
+  background: #6aace5;
+}
+
+section {
+  padding: 65px 7%;
+}
+
+.section-title {
+  font-size: 27px;
+  color: #a8d5f5;
+  margin-bottom: 30px;
+}
+
+.book {
+  max-width: 650px;
+  padding: 25px;
+  border: 1px solid #31577e;
+  border-radius: 18px;
+  background: linear-gradient(145deg, #102b50, #0b1d35);
+}
+
+.cover {
+  max-width: 300px;
+  height: 390px;
+  margin: 0 auto 30px;
+  border-radius: 8px;
+  border: 1px solid #78b8ec;
+  background:
+    radial-gradient(circle at 50% 30%, #478ccb, transparent 50%),
+    linear-gradient(160deg, #102b50, #071426 75%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 25px;
+  box-shadow: 0 10px 35px #0008;
+}
+
+.cover h2 {
+  color: #eaf4ff;
+  font-size: 27px;
+  line-height: 1.6;
+  letter-spacing: 2px;
+}
+
+.book h3 {
+  color: #d8eaff;
+  font-size: 23px;
+  margin-bottom: 12px;
+}
+
+.category {
+  color: #78b8ec;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.description {
+  color: #c1d9ef;
+  line-height: 1.9;
+  margin-top: 18px;
+}
+
+.about {
+  background: linear-gradient(120deg, #102b50, #071426);
+  text-align: center;
+}
+
+.about p {
+  color: #c1d9ef;
+  line-height: 2;
+  max-width: 550px;
+  margin: auto;
+}
+
+footer {
+  background: #050e1b;
+  border-top: 1px solid #31577e;
+  text-align: center;
+  padding: 35px 15px;
+  color: #a8c6e2;
+  font-size: 13px;
+}
+
+@media(max-width: 500px) {
+  header {
+    padding: 18px 5%;
+  }
+
+  .logo {
+    font-size: 17px;
+  }
+
+  nav a {
+    margin-left: 8px;
+    font-size: 12px;
+  }
+
+  .hero h1 {
+    font-size: 30px;
+  }
+
+  .cover {
+    height: 340px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">✦ KÜTÜPHANEM</div>
+
+  <nav>
+    <a href="#anasayfa">Ana Sayfa</a>
+    <a href="#kitaplar">Kitaplar</a>
+    <a href="#hakkimda">Hakkımda</a>
+  </nav>
+</header>
+
+<main>
+
+<div class="hero" id="anasayfa">
+  <div class="tag">KELİMELERİN GÜCÜNE İNAN</div>
+
+  <h1>Her kitabın<br>bir dünyası vardır.</h1>
+
+  <p>
+    Yeni dünyalar keşfetmeye, bilinmeyen hikâyelere
+    ve unutulmayacak karakterlere hoş geldin.
+  </p>
+
+  <a href="#kitaplar" class="button">
+    Kitapları Keşfet
+  </a>
+</div>
+
+<section id="kitaplar">
+
+  <h2 class="section-title">✦ Kitaplığım</h2>
+
+  <div class="book">
+
+    <div class="cover">
+      <h2>GEÇMİŞİN<br>BİR ADIM<br>ÖTESİNDE</h2>
+    </div>
+
+    <h3>Geçmişin Bir Adım Ötesinde</h3>
+
+    <div class="category">
+      POLİSİYE • GİZEM • DRAM
+    </div>
+
+    <p class="description">
+      Geçmişin ardında saklanan sırlar,
+      cevapsız sorular ve hiç beklenmedik gerçekler...
+      Her hikâyenin anlatılmayan bir tarafı vardır.
+    </p>
+
+    <a href="#yakinda" class="button">
+      Çok Yakında
+    </a>
+
+  </div>
+
+</section>
+
+<section class="about" id="hakkimda">
+
+  <h2 class="section-title">Yazar Hakkında</h2>
+
+  <p>
+    Kelimelerle kendi dünyasını kuran,
+    hikâyelerini okuyucularıyla paylaşmak isteyen
+    genç bir yazarın dijital kitaplığına hoş geldin.
+  </p>
+
+</section>
+
+<section id="yakinda">
+  <h2 class="section-title">Yeni Bölümler</h2>
+
+  <p class="description">
+    Yeni hikâyeler ve kitap bölümleri için
+    takipte kal.
+  </p>
+</section>
+
+</main>
+
+<footer>
+  © 2026 Kütüphanem
+  <p style="margin-top:10px">
+    Her hikâye bir iz bırakır. 
+  </p>
+</footer>
+
+</body>
+</html>
