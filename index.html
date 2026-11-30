@@ -1,196 +1,166 @@
 
+
 <!DOCTYPE html>
 <html lang="tr">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Geçmişin Bir Adım Ötesinde | Kitaplık</title>
-
+<title>Geçmişin Bir Adım Ötesinde</title>
 <style>
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-html {
-  scroll-behavior: smooth;
-}
+* { box-sizing: border-box; }
 
 body {
+  margin: 0;
+  background: #091522;
+  color: #e7edf3;
   font-family: Georgia, serif;
-  background: #071426;
-  color: #eaf4ff;
 }
 
 header {
-  padding: 22px 7%;
+  padding: 25px 8%;
+  border-bottom: 1px solid #26384b;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background: #0b1d35;
-  border-bottom: 1px solid #31577e;
 }
 
 .logo {
-  font-size: 23px;
-  color: #a8d5f5;
+  color: #b8d1e8;
   letter-spacing: 3px;
-}
-
-nav a {
-  color: #d8eaff;
-  text-decoration: none;
-  margin-left: 18px;
   font-size: 14px;
 }
 
+nav a {
+  color: #aab9c8;
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 13px;
+}
+
 .hero {
-  min-height: 420px;
-  padding: 90px 20px;
-  text-align: center;
-  background:
-    radial-gradient(circle at top right, #478ccb55, transparent 45%),
-    linear-gradient(135deg, #102b50, #071426, #245a91);
+  max-width: 1050px;
+  margin: auto;
+  padding: 95px 25px 85px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
 }
 
-.tag {
-  color: #a8d5f5;
+.small {
+  color: #8eabc5;
   letter-spacing: 4px;
-  font-size: 12px;
+  font-size: 11px;
 }
 
-.hero h1 {
-  font-size: 38px;
-  margin-top: 25px;
-  line-height: 1.4;
+h1 {
+  font-size: clamp(35px, 6vw, 65px);
+  line-height: 1.15;
+  font-weight: normal;
+  max-width: 570px;
 }
 
-.hero p {
-  color: #c1d9ef;
-  max-width: 500px;
-  margin: 20px auto;
+.description {
+  color: #aab9c8;
   line-height: 1.9;
+  max-width: 470px;
+  font-size: 15px;
+}
+
+.cover {
+  width: 245px;
+  min-width: 200px;
+  height: 355px;
+  padding: 28px 20px;
+  border: 1px solid #607b98;
+  background: linear-gradient(145deg,#203c59,#0c1c2d 65%,#172d43);
+  box-shadow: 15px 18px 35px #0008;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: center;
+}
+
+.cover h2 {
+  font-size: 25px;
+  line-height: 1.5;
+  font-weight: normal;
+  letter-spacing: 2px;
+}
+
+.cover small {
+  color: #b9cddd;
+  letter-spacing: 3px;
 }
 
 .button {
   display: inline-block;
-  background: linear-gradient(100deg, #478ccb, #245a91);
-  color: white;
+  padding: 13px 24px;
+  margin-top: 20px;
+  background: #b8d1e8;
+  color: #091522;
   text-decoration: none;
-  padding: 14px 27px;
-  border-radius: 30px;
-  margin-top: 15px;
-  transition: 0.3s;
-}
-
-.button:hover {
-  background: #6aace5;
+  font-size: 13px;
+  letter-spacing: 1px;
 }
 
 section {
-  padding: 65px 7%;
+  max-width: 900px;
+  margin: auto;
+  padding: 55px 25px;
 }
 
 .section-title {
-  font-size: 27px;
-  color: #a8d5f5;
-  margin-bottom: 30px;
+  font-size: 29px;
+  font-weight: normal;
+  border-bottom: 1px solid #31465b;
+  padding-bottom: 20px;
 }
 
-.book {
-  max-width: 650px;
-  padding: 25px;
-  border: 1px solid #31577e;
-  border-radius: 18px;
-  background: linear-gradient(145deg, #102b50, #0b1d35);
+.chapter {
+  display: block;
+  width: 100%;
+  padding: 20px 5px;
+  background: transparent;
+  color: #dce7f1;
+  border: none;
+  border-bottom: 1px solid #26384b;
+  text-align: left;
+  font-family: Georgia, serif;
+  font-size: 17px;
+  cursor: pointer;
 }
 
-.cover {
-  max-width: 300px;
-  height: 390px;
-  margin: 0 auto 30px;
-  border-radius: 8px;
-  border: 1px solid #78b8ec;
-  background:
-    radial-gradient(circle at 50% 30%, #478ccb, transparent 50%),
-    linear-gradient(160deg, #102b50, #071426 75%);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  padding: 25px;
-  box-shadow: 0 10px 35px #0008;
+.chapter:hover {
+  color: #9fc7e8;
 }
 
-.cover h2 {
-  color: #eaf4ff;
-  font-size: 27px;
-  line-height: 1.6;
-  letter-spacing: 2px;
-}
-
-.book h3 {
-  color: #d8eaff;
-  font-size: 23px;
-  margin-bottom: 12px;
-}
-
-.category {
-  color: #78b8ec;
-  font-size: 12px;
-  letter-spacing: 2px;
-}
-
-.description {
-  color: #c1d9ef;
-  line-height: 1.9;
-  margin-top: 18px;
-}
-
-.about {
-  background: linear-gradient(120deg, #102b50, #071426);
-  text-align: center;
-}
-
-.about p {
-  color: #c1d9ef;
+#chapter-content {
+  display: none;
+  margin-top: 35px;
+  color: #d4dce5;
+  font-size: 17px;
   line-height: 2;
-  max-width: 550px;
-  margin: auto;
+  white-space: pre-wrap;
 }
 
 footer {
-  background: #050e1b;
-  border-top: 1px solid #31577e;
+  border-top: 1px solid #26384b;
   text-align: center;
-  padding: 35px 15px;
-  color: #a8c6e2;
-  font-size: 13px;
+  padding: 30px;
+  color: #8295a8;
+  font-size: 12px;
 }
 
-@media(max-width: 500px) {
-  header {
-    padding: 18px 5%;
+@media(max-width:650px) {
+  .hero {
+    flex-direction: column-reverse;
+    text-align: center;
+    padding-top: 55px;
   }
-
-  .logo {
-    font-size: 17px;
-  }
-
-  nav a {
-    margin-left: 8px;
-    font-size: 12px;
-  }
-
-  .hero h1 {
-    font-size: 30px;
-  }
-
-  .cover {
-    height: 340px;
-  }
+  .description { margin: auto; }
+  nav a { margin-left: 8px; }
+  .cover { width: 210px; height: 310px; }
 }
 </style>
 </head>
@@ -198,127 +168,63 @@ footer {
 <body>
 
 <header>
-  <div class="logo">✦ KÜTÜPHANEM</div>
-
+  <div class="logo">SHADE OF BLUE</div>
   <nav>
-    <a href="#anasayfa">Ana Sayfa</a>
-    <a href="#kitaplar">Kitaplar</a>
-    <a href="#hakkimda">Hakkımda</a>
+    <a href="#home">Ana Sayfa</a>
+    <a href="#chapters">Bölümler</a>
   </nav>
 </header>
 
 <main>
-
-<div class="hero" id="anasayfa">
-  <div class="tag">KELİMELERİN GÜCÜNE İNAN</div>
-
-  <h1>Her kitabın<br>bir dünyası vardır.</h1>
-
-  <p>
-    Yeni dünyalar keşfetmeye, bilinmeyen hikâyelere
-    ve unutulmayacak karakterlere hoş geldin.
-  </p>
-
-  <a href="#kitaplar" class="button">
-    Kitapları Keşfet
-  </a>
-</div>
-
-<section id="kitaplar">
-
-  <h2 class="section-title">✦ Kitaplığım</h2>
-
-  <div class="book">
+  <div class="hero" id="home">
+    <div>
+      <div class="small">BİR ROMAN</div>
+      <h1>Geçmişin Bir Adım Ötesinde</h1>
+      <p class="description">
+        Bazı sırlar geçmişte kalmaz.
+        Bazı gerçekler ise ortaya çıktığında
+        her şeyi değiştirebilir.
+      </p>
+      <a class="button" href="#chapters">KİTABI OKU</a>
+    </div>
 
     <div class="cover">
+      <small>SHADE OF BLUE</small>
       <h2>GEÇMİŞİN<br>BİR ADIM<br>ÖTESİNDE</h2>
+      <small>BİR ROMAN</small>
     </div>
-
-    <h3>Geçmişin Bir Adım Ötesinde</h3>
-
-    <div class="category">
-      POLİSİYE • GİZEM • DRAM
-    </div>
-
-    <p class="description">
-      Geçmişin ardında saklanan sırlar,
-      cevapsız sorular ve hiç beklenmedik gerçekler...
-      Her hikâyenin anlatılmayan bir tarafı vardır.
-    </p>
-
-    <a href="#yakinda" class="button">
-      Çok Yakında
-    </a>
-
   </div>
 
-</section>
-
-<section class="about" id="hakkimda">
-
-  <h2 class="section-title">Yazar Hakkında</h2>
-
-  <p>
-    Kelimelerle kendi dünyasını kuran,
-    hikâyelerini okuyucularıyla paylaşmak isteyen
-    genç bir yazarın dijital kitaplığına hoş geldin.
-  </p>
-
-</section>
-
-<section id="yakinda">
-  <h2 class="section-title">Yeni Bölümler</h2>
-
-  <p class="description">
-    Yeni hikâyeler ve kitap bölümleri için
-    takipte kal.
-  </p>
-</section>
-
+  <section id="chapters">
+    <div class="small">OKUMA ARŞİVİ</div>
+    <h2 class="section-title">Bölümler</h2>
+    <div id="chapter-list"></div>
+    <article id="chapter-content"></article>
+  </section>
 </main>
 
 <footer>
-  © 2026 Kütüphanem
-  <p style="margin-top:10px">
-    Her hikâye bir iz bırakır. 
-  </p>
+  SHADE OF BLUE · TÜM HAKLARI SAKLIDIR
 </footer>
+
 <script src="chapters.js"></script>
-
-<section id="book-chapters" style="
-  max-width:800px;
-  margin:40px auto;
-  padding:20px;
-  color:#eaf4ff;
-">
-  <h2>Bölümler</h2>
-  <div id="chapter-list"></div>
-  <article id="chapter-content" style="
-    display:none;
-    margin-top:25px;
-    line-height:2;
-    white-space:pre-wrap;
-  "></article>
-</section>
-
 <script>
-  const list = document.getElementById("chapter-list");
-  const content = document.getElementById("chapter-content");
+const list = document.getElementById("chapter-list");
+const content = document.getElementById("chapter-content");
 
-  chapters.forEach((chapter, index) => {
-    const button = document.createElement("button");
-    button.textContent = chapter.title;
-    button.style.cssText =
-      "display:block;width:100%;padding:16px;margin:10px 0;background:#102943;color:white;border:1px solid #315578;border-radius:10px;text-align:left;";
+chapters.forEach((chapter) => {
+  const button = document.createElement("button");
+  button.className = "chapter";
+  button.textContent = "→  " + chapter.title;
 
-    button.onclick = () => {
-      content.style.display = "block";
-      content.textContent = chapter.content;
-      content.scrollIntoView({behavior:"smooth"});
-    };
+  button.onclick = () => {
+    content.style.display = "block";
+    content.textContent = chapter.content;
+    content.scrollIntoView({behavior:"smooth"});
+  };
 
-    list.appendChild(button);
-  });
+  list.appendChild(button);
+});
 </script>
 
 </body>
