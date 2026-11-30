@@ -283,6 +283,43 @@ footer {
     Her hikâye bir iz bırakır. 
   </p>
 </footer>
+<script src="chapters.js"></script>
+
+<section id="book-chapters" style="
+  max-width:800px;
+  margin:40px auto;
+  padding:20px;
+  color:#eaf4ff;
+">
+  <h2>Bölümler</h2>
+  <div id="chapter-list"></div>
+  <article id="chapter-content" style="
+    display:none;
+    margin-top:25px;
+    line-height:2;
+    white-space:pre-wrap;
+  "></article>
+</section>
+
+<script>
+  const list = document.getElementById("chapter-list");
+  const content = document.getElementById("chapter-content");
+
+  chapters.forEach((chapter, index) => {
+    const button = document.createElement("button");
+    button.textContent = chapter.title;
+    button.style.cssText =
+      "display:block;width:100%;padding:16px;margin:10px 0;background:#102943;color:white;border:1px solid #315578;border-radius:10px;text-align:left;";
+
+    button.onclick = () => {
+      content.style.display = "block";
+      content.textContent = chapter.content;
+      content.scrollIntoView({behavior:"smooth"});
+    };
+
+    list.appendChild(button);
+  });
+</script>
 
 </body>
 </html>
