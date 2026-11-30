@@ -80,8 +80,8 @@ Ve görünüşe göre geçmişim, düşündüğümden çok daha yakınımdaydı.
 `  },
   {
     title: "BÖLÜM 1: Bir Şeyler Eksik",
-    content: `
-  content: `“İnsan geçmişini gerçekten unutabilir mi, yoksa yalnızca hatırlamanın acı verdiği yerde yaşamayı mı öğrenir?”
+content: `
+“İnsan geçmişini gerçekten unutabilir mi, yoksa yalnızca hatırlamanın acı verdiği yerde yaşamayı mı öğrenir?”
 
 Zarfı bulduğum gecenin üzerinden üç gün geçmişti.
 
@@ -520,8 +520,8 @@ Ailemden hangisinin bana yalan söylediğini öğrenmek istiyordum.
 },
   {
     title: "BÖLÜM 2: Tanıdık Yüzler",
-    content: `
-  content: `“Bazen bir insanın sakladığı şey, söylediği yalandan çok daha ağırdır.”
+content: `
+“Bazen bir insanın sakladığı şey, söylediği yalandan çok daha ağırdır.”
 
 Cumartesi sabahı uyandığımda odamın perdelerinden içeri süzülen ışık, havanın pek de güzel olmadığını anlatmaya yetiyordu. Gri bulutlar gökyüzünü kaplamıştı. Camın kenarında biriken küçük yağmur damlaları, aşağı doğru ağır ağır ilerliyordu.
 
