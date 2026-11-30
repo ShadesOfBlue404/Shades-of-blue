@@ -81,7 +81,8 @@ Ve görünüşe göre geçmişim, düşündüğümden çok daha yakınımdaydı.
         }
   },
   {
-   
+   const chapters = [
+  {
     title: "BÖLÜM 1: Bir Şeyler Eksik",
   content: `“İnsan geçmişini gerçekten unutabilir mi, yoksa yalnızca hatırlamanın acı verdiği yerde yaşamayı mı öğrenir?”
 
@@ -522,7 +523,8 @@ Ailemden hangisinin bana yalan söylediğini öğrenmek istiyordum.
      }
   },
   {
-   
+   const chapters = [
+  {
     title: "BÖLÜM 2: Tanıdık Yüzler",
   content: `“Bazen bir insanın sakladığı şey, söylediği yalandan çok daha ağırdır.”
 
