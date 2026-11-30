@@ -1034,3 +1034,4 @@ Anahtarı çevirdim.
 Ve ilk kez, birilerinin benim neyi öğrenmemi istediğini değil, neyi öğrenmemem için uğraştığını merak ettim.
 `
 }
+];
